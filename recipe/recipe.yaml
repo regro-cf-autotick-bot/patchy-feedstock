@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: patchy
-  version: "3.0.0"
+  version: "4.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/patchy-${{ version }}.tar.gz
-  sha256: 7a578df85d81d67b4ef8a1e25538a6bd7c002f6259ca01aeb6fb27d4e89dc5fa
+  sha256: 8f50c9fb4e4e9f039d64a2e5daec346e113aba66215a7af53b5ade98eedc5cdc
 
 build:
   number: 0
